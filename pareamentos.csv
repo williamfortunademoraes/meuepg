@@ -10,7 +10,7 @@ ec:hbo2,HBO 2,vivoplay.xml,vivoplay.xml,Correspondência
 ec:hbofamily,HBO Family,vivoplay.xml,vivoplay.xml,Correspondência
 ec:hbomundi,HBO Mundi,vivoplay.xml,vivoplay.xml,Correspondência
 ec:hboplus,HBO Plus,vivoplay.xml,vivoplay.xml,Correspondência
-ec:hbopop,HBO Pop,vivoplay.xml,vivoplay.xml,Correspondência
+ec:hbopop,HBO POP,vivoplay.xml,vivoplay.xml,Correspondência
 ec:hbosignature,HBO Signature,vivoplay.xml,vivoplay.xml,Correspondência
 ec:hboxtreme,HBO Xtreme,vivoplay.xml,vivoplay.xml,Correspondência
 ec:megapix,Megapix,globo.xml,globo.xml,Correspondência
@@ -26,14 +26,14 @@ ec:tcpremium,Telecine Premium,globo.xml,globo.xml,Correspondência
 ec:tctouch,Telecine Touch,globo.xml,globo.xml,Correspondência
 ec:tntnovelas,TNT Novelas,vivoplay.xml,vivoplay.xml,Correspondência
 ec:tntseries,TNT Series,vivoplay.xml,vivoplay.xml,Correspondência
-ec:universaltv,Universal TV,vivoplay.xml,vivoplay.xml,Correspondência
+ec:universaltv,Universal,globo.xml,globo.xml,Correspondência
 ec:usa,USA,globo.xml,globo.xml,Correspondência
 ec:warner,Warner Channel,claro.xml,claro.xml,Correspondência
 ec:adultswim,Adult Swim,vivoplay.xml,vivoplay.xml,Correspondência
 ec:animalplanet,Animal Planet,vivoplay.xml,vivoplay.xml,Correspondência
 ec:comedycentral,Comedy Central,vinnyoliveira/epg-br fallback,vinnyoliveira/epg-br fallback,Correspondência
 ec:discoverychannel,Discovery Channel,vivoplay.xml,vivoplay.xml,Correspondência
-ec:discoveryhh,Discovery Home & Health,vivoplay.xml,vivoplay.xml,Correspondência
+ec:discoveryhh,Discovery H&H,,,Sem correspondência
 ec:discoveryscience,Discovery Science,vivoplay.xml,vivoplay.xml,Correspondência
 ec:discoverytheater,Discovery Theater,vivoplay.xml,vivoplay.xml,Correspondência
 ec:discoveryturbo,Discovery Turbo,vivoplay.xml,vivoplay.xml,Correspondência
@@ -43,12 +43,12 @@ ec:gnt,GNT,globo.xml,globo.xml,Correspondência
 ec:hgtv,HGTV,vivoplay.xml,vivoplay.xml,Correspondência
 ec:history,History,vivoplay.xml,vivoplay.xml,Correspondência
 ec:history2,History 2,vivoplay.xml,vivoplay.xml,Correspondência
-ec:discoveryid,Investigation Discovery,vivoplay.xml,vivoplay.xml,Correspondência
+ec:discoveryid,Discovery ID,vivoplay.xml,vivoplay.xml,Correspondência
 ec:mtv,MTV,vinnyoliveira/epg-br fallback,vinnyoliveira/epg-br fallback,Correspondência
 ec:multishow,Multishow,globo.xml,globo.xml,Correspondência
-ec:bandnews,BandNews,vivoplay.xml,vivoplay.xml,Correspondência
+ec:bandnews,Band News,vivoplay.xml,vivoplay.xml,Correspondência
 ec:cnnbrasil,CNN Brasil,claro.xml,claro.xml,Correspondência
-ec:globonews,GloboNews,globo.xml,globo.xml,Correspondência
+ec:globonews,Globo News,globo.xml,globo.xml,Correspondência
 ec:jovempannews,Jovem Pan News,vivoplay.xml,vivoplay.xml,Correspondência
 ec:recordnews,Record News,vivoplay.xml,vivoplay.xml,Correspondência
 ec:amazonprimevideo,Amazon Prime,,,Sem grade fixa
@@ -97,7 +97,7 @@ ec:max05,Max 05,,,Sem grade fixa
 ec:max06,Max 06,,,Sem grade fixa
 ec:nsports,N Sports,vivoplay.xml,vivoplay.xml,Correspondência
 ec:nossofutebol,Nosso Futebol,,,Sem correspondência
-ec:paramountplus,Paramount +,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:paramountplus,Paramount Plus,,,Sem correspondência
 ec:paramountplus02,Paramount + 02,,,Sem grade fixa
 ec:paramountplus03,Paramount+ 03,,,Sem correspondência
 ec:paramountplus04,Paramount+ 04,,,Sem correspondência
@@ -107,35 +107,35 @@ ec:paramountplus07,Paramount+ 07,,,Sem correspondência
 ec:premiere2,Premiere 2,epg.xml,epg.xml,Correspondência
 ec:premiere3,Premiere 3,epg.xml,epg.xml,Correspondência
 ec:premiere4,Premiere 4,vivoplay.xml,vivoplay.xml,Correspondência
-ec:premiere5,Premiere 5,epg.xml,epg.xml,Correspondência
+ec:premiere5,Premiere 5,vivoplay.xml,vivoplay.xml,Correspondência
 ec:premiere6,Premiere 6,vivoplay.xml,vivoplay.xml,Correspondência
 ec:premiere7,Premiere 7,epg.xml,epg.xml,Correspondência
 ec:premiere8,Premiere 8,,,Sem correspondência
 ec:premiereclubes,Premiere Clubes,epg.xml,epg.xml,Correspondência
-ec:sportv,SporTV,globo.xml,globo.xml,Correspondência
-ec:sportv2,SporTV 2,globo.xml,globo.xml,Correspondência
-ec:sportv3,SporTV 3,globo.xml,globo.xml,Correspondência
+ec:sportv,Sportv,globo.xml,globo.xml,Correspondência
+ec:sportv2,Sportv 2,globo.xml,globo.xml,Correspondência
+ec:sportv3,Sportv 3,globo.xml,globo.xml,Correspondência
 ec:sportynet,SportyNet,vivoplay.xml,vivoplay.xml,Correspondência
 ec:sportynet1,SportyNet +1,claro.xml,claro.xml,Correspondência
 ec:sportynet2,SportyNet +2,claro.xml,claro.xml,Correspondência
 ec:sportynet3,SportyNet +3,claro.xml,claro.xml,Correspondência
 ec:tnt,TNT,vivoplay.xml,vivoplay.xml,Correspondência
-ec:xsports,Xsports,vivoplay.xml,vivoplay.xml,Correspondência
+ec:xsports,XSports,vivoplay.xml,vivoplay.xml,Correspondência
 ec:bandsp,Band SP,,,Sem correspondência
 ec:globodf,Globo DF,,,Sem correspondência
-ec:globoes,Globo Espírito Santo,,,Sem correspondência
-ec:globomg,Globo Minas,,,Sem correspondência
-ec:globors,Globo Porto Alegre,,,Sem correspondência
-ec:globorj,Globo Rio,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
-ec:globosp,Globo São Paulo,claro.xml,claro.xml,Correspondência
+ec:globoes,Globo ES,,,Sem correspondência
+ec:globomg,Globo MG,,,Sem correspondência
+ec:globors,Globo RS,,,Sem correspondência
+ec:globorj,Globo RJ,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:globosp,Globo SP,claro.xml,claro.xml,Correspondência
 ec:recorddf,Record DF,,,Sem correspondência
 ec:recordes,Record Espírito Santo,,,Sem correspondência
-ec:recordmg,Record Minas,,,Sem correspondência
-ec:recordrj,Record Rio,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
-ec:recordsp,Record São Paulo,claro.xml,claro.xml,Correspondência
+ec:recordmg,Record MG,,,Sem correspondência
+ec:recordrj,Record RJ,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:recordsp,Record SP,claro.xml,claro.xml,Correspondência
 ec:redetv,RedeTV!,vivoplay.xml,vivoplay.xml,Correspondência
-ec:sbtrj,SBT Rio,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
-ec:sbtsp,SBT São Paulo,claro.xml,claro.xml,Correspondência
+ec:sbtrj,SBT RJ,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:sbtsp,SBT SP,claro.xml,claro.xml,Correspondência
 ec:tvcultura,TV Cultura,claro.xml,claro.xml,Correspondência
 ec:cartoonnetwork,Cartoon Network,vivoplay.xml,vivoplay.xml,Correspondência
 ec:cartoonito,Cartoonito,vivoplay.xml,vivoplay.xml,Correspondência
