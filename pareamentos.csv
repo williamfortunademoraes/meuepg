@@ -104,14 +104,14 @@ ec:paramountplus04,Paramount+ 04,,,Sem correspondência
 ec:paramountplus05,Paramount+ 05,,,Sem correspondência
 ec:paramountplus06,Paramount+ 06,,,Sem correspondência
 ec:paramountplus07,Paramount+ 07,,,Sem correspondência
-ec:premiere2,Premiere 2,epg.xml,epg.xml,Correspondência
-ec:premiere3,Premiere 3,epg.xml,epg.xml,Correspondência
-ec:premiere4,Premiere 4,vivoplay.xml,vivoplay.xml,Correspondência
-ec:premiere5,Premiere 5,epg.xml,epg.xml,Correspondência
-ec:premiere6,Premiere 6,epg.xml,epg.xml,Correspondência
-ec:premiere7,Premiere 7,epg.xml,epg.xml,Correspondência
+ec:premiere2,Premiere 2,claro.xml,claro.xml,Correspondência
+ec:premiere3,Premiere 3,claro.xml,claro.xml,Correspondência
+ec:premiere4,Premiere 4,claro.xml,claro.xml,Correspondência
+ec:premiere5,Premiere 5,claro.xml,claro.xml,Correspondência
+ec:premiere6,Premiere 6,claro.xml,claro.xml,Correspondência
+ec:premiere7,Premiere 7,claro.xml,claro.xml,Correspondência
 ec:premiere8,Premiere 8,,,Sem correspondência
-ec:premiereclubes,Premiere Clubes,epg.xml,epg.xml,Correspondência
+ec:premiereclubes,Premiere Clubes,claro.xml,claro.xml,Correspondência
 ec:sportv,Sportv,globo.xml,globo.xml,Correspondência
 ec:sportv2,Sportv 2,globo.xml,globo.xml,Correspondência
 ec:sportv3,Sportv 3,globo.xml,globo.xml,Correspondência
@@ -150,7 +150,7 @@ ec:tvratimbum,TV Ra Tim Bum,vivoplay.xml,vivoplay.xml,Correspondência
 ec:cancaonova,Canção Nova,vivoplay.xml,vivoplay.xml,Correspondência
 ec:novotempo,Novo Tempo,vivoplay.xml,vivoplay.xml,Correspondência
 ec:paieterno,Pai Eterno,claro.xml,claro.xml,Correspondência
-ec:redegospel,Rede Gospel,epg.xml,epg.xml,Correspondência
+ec:redegospel,Rede Gospel,claro.xml,claro.xml,Correspondência
 ec:redevida,Rede Vida,vivoplay.xml,vivoplay.xml,Correspondência
 ec:tvaparecida,TV Aparecida,vivoplay.xml,vivoplay.xml,Correspondência
 ec:tvevangelizar,TV Evangelizar,vivoplay.xml,vivoplay.xml,Correspondência
