@@ -4,7 +4,7 @@ ec:amc,AMC,vivoplay.xml,vivoplay.xml,Correspondência
 ec:amcseries,AMC Séries,EPG-Scrapper-BR,EPG-Scrapper-BR,Correspondência
 ec:axn,AXN,vivoplay.xml,vivoplay.xml,Correspondência
 ec:cinemax,Cinemax,vivoplay.xml,vivoplay.xml,Correspondência
-ec:globoplaynovelas,Globoplay Novelas,globo.xml,globo.xml,Correspondência
+ec:globoplaynovelas,Globoplay Novelas,vivoplay.xml,vivoplay.xml,Correspondência
 ec:hbo,HBO,vivoplay.xml,vivoplay.xml,Correspondência
 ec:hbo2,HBO 2,vivoplay.xml,vivoplay.xml,Correspondência
 ec:hbofamily,HBO Family,vivoplay.xml,vivoplay.xml,Correspondência
@@ -13,21 +13,21 @@ ec:hboplus,HBO Plus,vivoplay.xml,vivoplay.xml,Correspondência
 ec:hbopop,HBO POP,vivoplay.xml,vivoplay.xml,Correspondência
 ec:hbosignature,HBO Signature,vivoplay.xml,vivoplay.xml,Correspondência
 ec:hboxtreme,HBO Xtreme,vivoplay.xml,vivoplay.xml,Correspondência
-ec:megapix,Megapix,globo.xml,globo.xml,Correspondência
+ec:megapix,Megapix,vivoplay.xml,vivoplay.xml,Correspondência
 ec:paramountnetwork,Paramount Network,,,Sem correspondência
 ec:sonychannel,Sony Channel,claro.xml,claro.xml,Correspondência
 ec:space,Space,vivoplay.xml,vivoplay.xml,Correspondência
-ec:studiouniversal,Studio Universal,globo.xml,globo.xml,Correspondência
-ec:tcaction,Telecine Action,globo.xml,globo.xml,Correspondência
-ec:tccult,Telecine Cult,globo.xml,globo.xml,Correspondência
-ec:tcfun,Telecine Fun,globo.xml,globo.xml,Correspondência
-ec:tcpipoca,Telecine Pipoca,globo.xml,globo.xml,Correspondência
-ec:tcpremium,Telecine Premium,globo.xml,globo.xml,Correspondência
-ec:tctouch,Telecine Touch,globo.xml,globo.xml,Correspondência
+ec:studiouniversal,Studio Universal,vivoplay.xml,vivoplay.xml,Correspondência
+ec:tcaction,Telecine Action,vivoplay.xml,vivoplay.xml,Correspondência
+ec:tccult,Telecine Cult,vivoplay.xml,vivoplay.xml,Correspondência
+ec:tcfun,Telecine Fun,vivoplay.xml,vivoplay.xml,Correspondência
+ec:tcpipoca,Telecine Pipoca,vivoplay.xml,vivoplay.xml,Correspondência
+ec:tcpremium,Telecine Premium,claro.xml,claro.xml,Correspondência
+ec:tctouch,Telecine Touch,vivoplay.xml,vivoplay.xml,Correspondência
 ec:tntnovelas,TNT Novelas,vivoplay.xml,vivoplay.xml,Correspondência
 ec:tntseries,TNT Series,vivoplay.xml,vivoplay.xml,Correspondência
-ec:universaltv,Universal,globo.xml,globo.xml,Correspondência
-ec:usa,USA,globo.xml,globo.xml,Correspondência
+ec:universaltv,Universal,,,Sem correspondência
+ec:usa,USA,vivoplay.xml,vivoplay.xml,Correspondência
 ec:warner,Warner Channel,claro.xml,claro.xml,Correspondência
 ec:adultswim,Adult Swim,vivoplay.xml,vivoplay.xml,Correspondência
 ec:animalplanet,Animal Planet,vivoplay.xml,vivoplay.xml,Correspondência
@@ -39,16 +39,16 @@ ec:discoverytheater,Discovery Theater,vivoplay.xml,vivoplay.xml,Correspondência
 ec:discoveryturbo,Discovery Turbo,vivoplay.xml,vivoplay.xml,Correspondência
 ec:discoveryworld,Discovery World,vivoplay.xml,vivoplay.xml,Correspondência
 ec:foodnetwork,Food Network,vivoplay.xml,vivoplay.xml,Correspondência
-ec:gnt,GNT,globo.xml,globo.xml,Correspondência
+ec:gnt,GNT,vivoplay.xml,vivoplay.xml,Correspondência
 ec:hgtv,HGTV,vivoplay.xml,vivoplay.xml,Correspondência
 ec:history,History,vivoplay.xml,vivoplay.xml,Correspondência
 ec:history2,History 2,vivoplay.xml,vivoplay.xml,Correspondência
 ec:discoveryid,Discovery ID,vivoplay.xml,vivoplay.xml,Correspondência
 ec:mtv,MTV,vinnyoliveira/epg-br fallback,vinnyoliveira/epg-br fallback,Correspondência
-ec:multishow,Multishow,globo.xml,globo.xml,Correspondência
+ec:multishow,Multishow,vivoplay.xml,vivoplay.xml,Correspondência
 ec:bandnews,Band News,vivoplay.xml,vivoplay.xml,Correspondência
 ec:cnnbrasil,CNN Brasil,claro.xml,claro.xml,Correspondência
-ec:globonews,Globo News,globo.xml,globo.xml,Correspondência
+ec:globonews,Globo News,vivoplay.xml,vivoplay.xml,Correspondência
 ec:jovempannews,Jovem Pan News,vivoplay.xml,vivoplay.xml,Correspondência
 ec:recordnews,Record News,vivoplay.xml,vivoplay.xml,Correspondência
 ec:amazonprimevideo,Amazon Prime,,,Sem grade fixa
@@ -71,7 +71,7 @@ ec:cazetv3,CazéTV 3,,,Sem grade fixa
 ec:cazetv4,CazéTV 4,,,Sem grade fixa
 ec:cazetv5,CazéTV 5,,,Sem grade fixa
 ec:cazetv6,CazéTV 6,,,Sem grade fixa
-ec:combate,Combate,globo.xml,globo.xml,Correspondência
+ec:combate,Combate,vivoplay.xml,vivoplay.xml,Correspondência
 ec:dazn,DAZN,,,Sem grade fixa
 ec:disneyplus07,Disney + 07,,,Sem grade fixa
 ec:disneyplus08,Disney + 08,,,Sem grade fixa
@@ -88,7 +88,7 @@ ec:espn3,ESPN 3,vivoplay.xml,vivoplay.xml,Correspondência
 ec:espn4,ESPN 4,vivoplay.xml,vivoplay.xml,Correspondência
 ec:espn5,ESPN 5,vivoplay.xml,vivoplay.xml,Correspondência
 ec:espn6,ESPN 6,vivoplay.xml,vivoplay.xml,Correspondência
-ec:getv,GE TV,globo.xml,globo.xml,Correspondência
+ec:getv,GE TV,claro.xml,claro.xml,Correspondência
 ec:max,Max,,,Sem grade fixa
 ec:max02,Max 02,,,Sem grade fixa
 ec:max03,Max 03,,,Sem grade fixa
@@ -112,9 +112,9 @@ ec:premiere6,Premiere 6,claro.xml,claro.xml,Correspondência
 ec:premiere7,Premiere 7,claro.xml,claro.xml,Correspondência
 ec:premiere8,Premiere 8,,,Sem correspondência
 ec:premiereclubes,Premiere Clubes,claro.xml,claro.xml,Correspondência
-ec:sportv,Sportv,globo.xml,globo.xml,Correspondência
-ec:sportv2,Sportv 2,globo.xml,globo.xml,Correspondência
-ec:sportv3,Sportv 3,globo.xml,globo.xml,Correspondência
+ec:sportv,Sportv,vivoplay.xml,vivoplay.xml,Correspondência
+ec:sportv2,Sportv 2,vivoplay.xml,vivoplay.xml,Correspondência
+ec:sportv3,Sportv 3,vivoplay.xml,vivoplay.xml,Correspondência
 ec:sportynet,SportyNet,vivoplay.xml,vivoplay.xml,Correspondência
 ec:sportynet1,SportyNet +1,claro.xml,claro.xml,Correspondência
 ec:sportynet2,SportyNet +2,claro.xml,claro.xml,Correspondência
@@ -141,8 +141,8 @@ ec:cartoonnetwork,Cartoon Network,vivoplay.xml,vivoplay.xml,Correspondência
 ec:cartoonito,Cartoonito,vivoplay.xml,vivoplay.xml,Correspondência
 ec:discoverykids,Discovery Kids,vivoplay.xml,vivoplay.xml,Correspondência
 ec:dreamworks,DreamWorks,vivoplay.xml,vivoplay.xml,Correspondência
-ec:gloob,Gloob,globo.xml,globo.xml,Correspondência
-ec:gloobinho,Gloobinho,globo.xml,globo.xml,Correspondência
+ec:gloob,Gloob,vivoplay.xml,vivoplay.xml,Correspondência
+ec:gloobinho,Gloobinho,vivoplay.xml,vivoplay.xml,Correspondência
 ec:nickjr,Nick Jr.,EPG-Scrapper-BR,EPG-Scrapper-BR,Correspondência
 ec:nickelodeon,Nickelodeon,,,Sem correspondência
 ec:tooncast,Tooncast,vivoplay.xml,vivoplay.xml,Correspondência
