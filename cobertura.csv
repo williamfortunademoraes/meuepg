@@ -1,56 +1,56 @@
 TvvioId,Canal,Status,Programas,Programas com capa,Programas com descrição,Programas com categoria,Programas com classificação,Fonte prioritária
-ec:aee,A&E,Correspondência,85,19,85,19,85,vivoplay.xml
-ec:amc,AMC,Correspondência,39,36,39,36,39,vivoplay.xml
-ec:amcseries,AMC Séries,Correspondência,64,26,64,26,26,EPG-Scrapper-BR
-ec:axn,AXN,Correspondência,63,59,63,59,63,vivoplay.xml
-ec:cinemax,Cinemax,Correspondência,40,29,40,29,40,vivoplay.xml
-ec:globoplaynovelas,Globoplay Novelas,Correspondência,66,54,66,54,66,vivoplay.xml
-ec:hbo,HBO,Correspondência,37,34,37,34,37,vivoplay.xml
-ec:hbo2,HBO 2,Correspondência,28,22,28,22,28,vivoplay.xml
-ec:hbofamily,HBO Family,Correspondência,41,13,41,13,41,vivoplay.xml
-ec:hbomundi,HBO Mundi,Correspondência,29,24,29,24,29,vivoplay.xml
-ec:hboplus,HBO Plus,Correspondência,32,0,32,29,3,vivoplay.xml
-ec:hbopop,HBO POP,Correspondência,32,26,31,26,32,vivoplay.xml
-ec:hbosignature,HBO Signature,Correspondência,41,21,41,21,41,vivoplay.xml
-ec:hboxtreme,HBO Xtreme,Correspondência,29,12,29,12,29,vivoplay.xml
-ec:megapix,Megapix,Correspondência,28,19,28,19,28,vivoplay.xml
+ec:aee,A&E,Correspondência,91,25,91,25,91,claro.xml
+ec:amc,AMC,Correspondência,44,43,44,43,44,claro.xml
+ec:amcseries,AMC Séries,Correspondência,67,37,67,37,37,EPG-Scrapper-BR
+ec:axn,AXN,Correspondência,64,64,64,64,64,claro.xml
+ec:cinemax,Cinemax,Correspondência,45,35,45,35,45,claro.xml
+ec:globoplaynovelas,Globoplay Novelas,Correspondência,66,60,66,60,66,claro.xml
+ec:hbo,HBO,Correspondência,37,37,37,37,37,claro.xml
+ec:hbo2,HBO 2,Correspondência,29,26,29,26,29,claro.xml
+ec:hbofamily,HBO Family,Correspondência,43,17,43,17,43,claro.xml
+ec:hbomundi,HBO Mundi,Correspondência,28,26,28,26,28,claro.xml
+ec:hboplus,HBO Plus,Correspondência,35,0,35,35,0,EPG-Scrapper-BR
+ec:hbopop,HBO POP,Correspondência,31,28,31,28,31,claro.xml
+ec:hbosignature,HBO Signature,Correspondência,39,20,39,20,39,claro.xml
+ec:hboxtreme,HBO Xtreme,Correspondência,29,14,29,14,29,claro.xml
+ec:megapix,Megapix,Correspondência,28,21,28,21,28,claro.xml
 ec:paramountnetwork,Paramount Network,Sem correspondência,0,0,0,0,0,
-ec:sonychannel,Sony Channel,Correspondência,31,1,31,1,31,claro.xml
-ec:space,Space,Correspondência,48,31,48,31,48,vivoplay.xml
-ec:studiouniversal,Studio Universal,Correspondência,40,29,40,29,40,vivoplay.xml
-ec:tcaction,Telecine Action,Correspondência,29,18,29,18,29,vivoplay.xml
-ec:tccult,Telecine Cult,Correspondência,32,19,32,19,32,vivoplay.xml
-ec:tcfun,Telecine Fun,Correspondência,32,26,32,26,32,vivoplay.xml
-ec:tcpipoca,Telecine Pipoca,Correspondência,32,25,32,25,32,vivoplay.xml
-ec:tcpremium,Telecine Premium,Correspondência,30,17,30,17,30,claro.xml
-ec:tctouch,Telecine Touch,Correspondência,30,22,30,22,30,vivoplay.xml
-ec:tntnovelas,TNT Novelas,Correspondência,67,15,67,15,67,vivoplay.xml
-ec:tntseries,TNT Series,Correspondência,73,27,72,27,72,vivoplay.xml
+ec:sonychannel,Sony Channel,Correspondência,31,2,31,2,31,claro.xml
+ec:space,Space,Correspondência,56,38,56,38,56,claro.xml
+ec:studiouniversal,Studio Universal,Correspondência,40,30,40,30,40,claro.xml
+ec:tcaction,Telecine Action,Correspondência,29,21,29,21,29,claro.xml
+ec:tccult,Telecine Cult,Correspondência,32,20,32,20,32,claro.xml
+ec:tcfun,Telecine Fun,Correspondência,33,29,33,29,33,claro.xml
+ec:tcpipoca,Telecine Pipoca,Correspondência,32,27,32,27,32,claro.xml
+ec:tcpremium,Telecine Premium,Correspondência,29,19,29,19,29,claro.xml
+ec:tctouch,Telecine Touch,Correspondência,30,22,30,22,30,claro.xml
+ec:tntnovelas,TNT Novelas,Correspondência,67,22,67,22,67,claro.xml
+ec:tntseries,TNT Series,Correspondência,72,22,71,22,71,claro.xml
 ec:universaltv,Universal,Sem correspondência,0,0,0,0,0,
-ec:usa,USA,Correspondência,56,51,56,51,56,vivoplay.xml
-ec:warner,Warner Channel,Correspondência,91,72,91,72,91,claro.xml
-ec:adultswim,Adult Swim,Correspondência,145,78,145,78,145,vivoplay.xml
-ec:animalplanet,Animal Planet,Correspondência,71,25,71,25,71,vivoplay.xml
-ec:comedycentral,Comedy Central,Correspondência,60,60,60,60,59,vinnyoliveira/epg-br fallback
-ec:discoverychannel,Discovery Channel,Correspondência,70,31,70,31,70,vivoplay.xml
+ec:usa,USA,Correspondência,59,58,59,58,59,claro.xml
+ec:warner,Warner Channel,Correspondência,86,68,86,68,86,claro.xml
+ec:adultswim,Adult Swim,Correspondência,144,88,144,88,144,claro.xml
+ec:animalplanet,Animal Planet,Correspondência,71,27,71,27,71,claro.xml
+ec:comedycentral,Comedy Central,Correspondência,58,58,58,58,57,vinnyoliveira/epg-br fallback
+ec:discoverychannel,Discovery Channel,Correspondência,69,34,69,34,69,claro.xml
 ec:discoveryhh,Discovery H&H,Sem correspondência,0,0,0,0,0,
-ec:discoveryscience,Discovery Science,Correspondência,68,63,68,63,68,vivoplay.xml
-ec:discoverytheater,Discovery Theater,Correspondência,67,63,67,63,67,vivoplay.xml
-ec:discoveryturbo,Discovery Turbo,Correspondência,77,5,77,5,77,vivoplay.xml
-ec:discoveryworld,Discovery World,Correspondência,115,109,115,109,115,vivoplay.xml
-ec:foodnetwork,Food Network,Correspondência,108,52,108,52,108,vivoplay.xml
-ec:gnt,GNT,Correspondência,65,58,65,58,65,vivoplay.xml
-ec:hgtv,HGTV,Correspondência,94,36,94,36,94,vivoplay.xml
-ec:history,History,Correspondência,69,56,69,56,69,vivoplay.xml
-ec:history2,History 2,Correspondência,65,31,65,31,65,vivoplay.xml
-ec:discoveryid,Discovery ID,Correspondência,77,49,77,49,77,vivoplay.xml
-ec:mtv,MTV,Correspondência,87,87,87,87,11,vinnyoliveira/epg-br fallback
-ec:multishow,Multishow,Correspondência,97,61,97,61,97,vivoplay.xml
-ec:bandnews,Band News,Correspondência,57,48,57,57,26,vivoplay.xml
-ec:cnnbrasil,CNN Brasil,Correspondência,35,13,35,26,16,claro.xml
-ec:globonews,Globo News,Correspondência,41,17,41,41,17,vivoplay.xml
-ec:jovempannews,Jovem Pan News,Correspondência,28,11,28,28,10,vivoplay.xml
-ec:recordnews,Record News,Correspondência,62,41,62,62,28,vivoplay.xml
+ec:discoveryscience,Discovery Science,Correspondência,69,69,69,69,69,claro.xml
+ec:discoverytheater,Discovery Theater,Correspondência,69,69,69,69,69,claro.xml
+ec:discoveryturbo,Discovery Turbo,Correspondência,78,10,78,10,78,claro.xml
+ec:discoveryworld,Discovery World,Correspondência,115,115,115,115,115,claro.xml
+ec:foodnetwork,Food Network,Correspondência,105,61,105,61,105,claro.xml
+ec:gnt,GNT,Correspondência,68,63,68,63,68,claro.xml
+ec:hgtv,HGTV,Correspondência,94,45,94,45,94,claro.xml
+ec:history,History,Correspondência,69,60,69,60,69,claro.xml
+ec:history2,History 2,Correspondência,69,36,69,36,69,claro.xml
+ec:discoveryid,Discovery ID,Correspondência,76,46,76,46,76,claro.xml
+ec:mtv,MTV,Correspondência,79,79,79,79,9,vinnyoliveira/epg-br fallback
+ec:multishow,Multishow,Correspondência,104,72,104,72,104,claro.xml
+ec:bandnews,Band News,Correspondência,64,61,64,64,34,claro.xml
+ec:cnnbrasil,CNN Brasil,Correspondência,29,10,29,21,11,claro.xml
+ec:globonews,Globo News,Correspondência,44,19,44,44,25,claro.xml
+ec:jovempannews,Jovem Pan News,Correspondência,32,16,32,32,12,claro.xml
+ec:recordnews,Record News,Correspondência,61,44,61,61,33,claro.xml
 ec:amazonprimevideo,Amazon Prime,Sem grade fixa,0,0,0,0,0,
 ec:amazonprimevideo02,Amazon Prime 02,Sem grade fixa,0,0,0,0,0,
 ec:amazonprimevideo03,Amazon Prime 03,Sem grade fixa,0,0,0,0,0,
@@ -62,40 +62,40 @@ ec:appletv03,Apple TV 03,Sem grade fixa,0,0,0,0,0,
 ec:appletv04,Apple TV 04,Sem grade fixa,0,0,0,0,0,
 ec:appletv05,Apple TV 05,Sem grade fixa,0,0,0,0,0,
 ec:appletv06,Apple TV 06,Sem grade fixa,0,0,0,0,0,
-ec:bandsports,Band Sports,Correspondência,54,17,54,18,18,vivoplay.xml
+ec:bandsports,Band Sports,Correspondência,55,17,55,18,16,claro.xml
 ec:canalgoat,Canal GOAT,Sem correspondência,0,0,0,0,0,
-ec:canaloff,Canal Off,Correspondência,108,87,108,87,108,vivoplay.xml
+ec:canaloff,Canal Off,Correspondência,109,90,109,90,109,claro.xml
 ec:cazetv,CazéTV,Sem grade fixa,0,0,0,0,0,
 ec:cazetv2,CazéTV 2,Sem grade fixa,0,0,0,0,0,
 ec:cazetv3,CazéTV 3,Sem grade fixa,0,0,0,0,0,
 ec:cazetv4,CazéTV 4,Sem grade fixa,0,0,0,0,0,
 ec:cazetv5,CazéTV 5,Sem grade fixa,0,0,0,0,0,
 ec:cazetv6,CazéTV 6,Sem grade fixa,0,0,0,0,0,
-ec:combate,Combate,Correspondência,30,3,30,30,2,claro.xml
+ec:combate,Combate,Correspondência,34,3,34,34,2,claro.xml
 ec:dazn,DAZN,Sem grade fixa,0,0,0,0,0,
 ec:disneyplus07,Disney + 07,Sem grade fixa,0,0,0,0,0,
 ec:disneyplus08,Disney + 08,Sem grade fixa,0,0,0,0,0,
 ec:disneyplus09,Disney + 09,Sem grade fixa,0,0,0,0,0,
-ec:disneyplus,Disney+,Correspondência,105,0,105,105,0,EPG-Scrapper-BR
+ec:disneyplus,Disney+,Correspondência,117,0,117,117,0,EPG-Scrapper-BR
 ec:disneyplus02,Disney+ 02,Sem correspondência,0,0,0,0,0,
 ec:disneyplus03,Disney+ 03,Sem correspondência,0,0,0,0,0,
 ec:disneyplus04,Disney+ 04,Sem correspondência,0,0,0,0,0,
 ec:disneyplus05,Disney+ 05,Sem correspondência,0,0,0,0,0,
 ec:disneyplus06,Disney+ 06,Sem correspondência,0,0,0,0,0,
-ec:espn,ESPN,Correspondência,50,18,50,29,19,vivoplay.xml
-ec:espn2,ESPN 2,Correspondência,35,10,35,22,5,vivoplay.xml
-ec:espn3,ESPN 3,Correspondência,41,8,41,25,8,vivoplay.xml
-ec:espn4,ESPN 4,Correspondência,41,8,41,13,14,vivoplay.xml
-ec:espn5,ESPN 5,Correspondência,37,7,37,9,16,vivoplay.xml
-ec:espn6,ESPN 6,Correspondência,31,5,31,5,5,vivoplay.xml
-ec:getv,GE TV,Correspondência,27,0,27,2,0,claro.xml
+ec:espn,ESPN,Correspondência,48,19,48,30,17,claro.xml
+ec:espn2,ESPN 2,Correspondência,35,11,35,24,1,claro.xml
+ec:espn3,ESPN 3,Correspondência,41,11,41,27,8,claro.xml
+ec:espn4,ESPN 4,Correspondência,40,9,40,14,14,claro.xml
+ec:espn5,ESPN 5,Correspondência,35,7,35,9,15,claro.xml
+ec:espn6,ESPN 6,Correspondência,32,6,32,6,5,claro.xml
+ec:getv,GE TV,Correspondência,27,0,27,0,0,claro.xml
 ec:max,Max,Sem grade fixa,0,0,0,0,0,
 ec:max02,Max 02,Sem grade fixa,0,0,0,0,0,
 ec:max03,Max 03,Sem grade fixa,0,0,0,0,0,
 ec:max04,Max 04,Sem grade fixa,0,0,0,0,0,
 ec:max05,Max 05,Sem grade fixa,0,0,0,0,0,
 ec:max06,Max 06,Sem grade fixa,0,0,0,0,0,
-ec:nsports,N Sports,Correspondência,18,0,18,0,15,vivoplay.xml
+ec:nsports,N Sports,Correspondência,19,0,19,0,18,vivoplay.xml
 ec:nossofutebol,Nosso Futebol,Sem correspondência,0,0,0,0,0,
 ec:paramountplus,Paramount Plus,Sem correspondência,0,0,0,0,0,
 ec:paramountplus02,Paramount + 02,Sem grade fixa,0,0,0,0,0,
@@ -111,46 +111,46 @@ ec:premiere5,Premiere 5,Correspondência,28,0,28,28,0,claro.xml
 ec:premiere6,Premiere 6,Correspondência,28,0,28,28,0,claro.xml
 ec:premiere7,Premiere 7,Correspondência,28,0,28,28,0,claro.xml
 ec:premiere8,Premiere 8,Sem correspondência,0,0,0,0,0,
-ec:premiereclubes,Premiere Clubes,Correspondência,69,0,69,69,0,claro.xml
-ec:sportv,Sportv,Correspondência,58,13,58,56,13,vivoplay.xml
-ec:sportv2,Sportv 2,Correspondência,26,0,26,26,1,vivoplay.xml
-ec:sportv3,Sportv 3,Correspondência,35,4,35,35,3,vivoplay.xml
-ec:sportynet,SportyNet,Correspondência,39,0,39,0,4,vivoplay.xml
-ec:sportynet1,SportyNet +1,Correspondência,19,0,19,17,0,claro.xml
-ec:sportynet2,SportyNet +2,Correspondência,19,0,19,17,0,claro.xml
-ec:sportynet3,SportyNet +3,Correspondência,19,0,19,17,0,claro.xml
-ec:tnt,TNT,Correspondência,43,41,43,41,43,vivoplay.xml
-ec:xsports,XSports,Correspondência,34,0,12,0,0,vivoplay.xml
+ec:premiereclubes,Premiere Clubes,Correspondência,76,0,76,76,0,claro.xml
+ec:sportv,Sportv,Correspondência,63,13,63,63,13,claro.xml
+ec:sportv2,Sportv 2,Correspondência,25,0,25,25,1,claro.xml
+ec:sportv3,Sportv 3,Correspondência,35,4,35,35,3,claro.xml
+ec:sportynet,SportyNet,Correspondência,44,0,44,2,6,claro.xml
+ec:sportynet1,SportyNet +1,Correspondência,19,0,19,19,0,claro.xml
+ec:sportynet2,SportyNet +2,Correspondência,19,0,19,19,0,claro.xml
+ec:sportynet3,SportyNet +3,Correspondência,19,0,19,19,0,claro.xml
+ec:tnt,TNT,Correspondência,52,52,52,52,52,claro.xml
+ec:xsports,XSports,Correspondência,37,0,13,0,0,xsports.xml
 ec:bandsp,Band SP,Sem correspondência,0,0,0,0,0,
 ec:globodf,Globo DF,Sem correspondência,0,0,0,0,0,
 ec:globoes,Globo ES,Sem correspondência,0,0,0,0,0,
 ec:globomg,Globo MG,Sem correspondência,0,0,0,0,0,
 ec:globors,Globo RS,Sem correspondência,0,0,0,0,0,
-ec:globorj,Globo RJ,Correspondência,52,22,52,22,16,rootcoder/epgtv Rio map
-ec:globosp,Globo SP,Correspondência,51,32,51,32,42,claro.xml
+ec:globorj,Globo RJ,Correspondência,53,22,53,22,16,rootcoder/epgtv Rio map
+ec:globosp,Globo SP,Correspondência,52,36,52,36,43,claro.xml
 ec:recorddf,Record DF,Sem correspondência,0,0,0,0,0,
 ec:recordes,Record Espírito Santo,Sem correspondência,0,0,0,0,0,
 ec:recordmg,Record MG,Sem correspondência,0,0,0,0,0,
 ec:recordrj,Record RJ,Correspondência,39,0,39,0,0,rootcoder/epgtv Rio map
-ec:recordsp,Record SP,Correspondência,49,0,49,0,26,claro.xml
-ec:redetv,RedeTV!,Correspondência,52,31,43,40,34,vivoplay.xml
-ec:sbtrj,SBT RJ,Correspondência,40,34,40,34,25,rootcoder/epgtv Rio map
-ec:sbtsp,SBT SP,Correspondência,37,0,37,0,26,claro.xml
-ec:tvcultura,TV Cultura,Correspondência,127,109,127,109,126,claro.xml
-ec:cartoonnetwork,Cartoon Network,Correspondência,252,0,252,0,252,vivoplay.xml
-ec:cartoonito,Cartoonito,Correspondência,383,252,383,252,383,vivoplay.xml
-ec:discoverykids,Discovery Kids,Correspondência,250,151,250,151,250,vivoplay.xml
-ec:dreamworks,DreamWorks,Correspondência,23,1,23,1,10,vivoplay.xml
-ec:gloob,Gloob,Correspondência,160,149,160,149,160,vivoplay.xml
-ec:gloobinho,Gloobinho,Correspondência,437,368,437,368,437,vivoplay.xml
+ec:recordsp,Record SP,Correspondência,50,0,50,0,28,claro.xml
+ec:redetv,RedeTV!,Correspondência,55,38,47,47,37,EPG-Scrapper-BR
+ec:sbtrj,SBT RJ,Correspondência,41,38,41,38,28,rootcoder/epgtv Rio map
+ec:sbtsp,SBT SP,Correspondência,38,0,38,0,23,claro.xml
+ec:tvcultura,TV Cultura,Correspondência,130,115,130,115,130,claro.xml
+ec:cartoonnetwork,Cartoon Network,Correspondência,248,0,248,0,248,claro.xml
+ec:cartoonito,Cartoonito,Correspondência,370,256,370,256,370,claro.xml
+ec:discoverykids,Discovery Kids,Correspondência,250,169,250,169,250,claro.xml
+ec:dreamworks,DreamWorks,Correspondência,14,1,14,1,1,EPG-Scrapper-BR
+ec:gloob,Gloob,Correspondência,166,160,166,160,166,claro.xml
+ec:gloobinho,Gloobinho,Correspondência,432,387,432,387,432,claro.xml
 ec:nickjr,Nick Jr.,Correspondência,15,0,15,15,0,EPG-Scrapper-BR
 ec:nickelodeon,Nickelodeon,Sem correspondência,0,0,0,0,0,
-ec:tooncast,Tooncast,Correspondência,265,240,265,240,265,vivoplay.xml
-ec:tvratimbum,TV Ra Tim Bum,Correspondência,210,183,210,183,210,vivoplay.xml
-ec:cancaonova,Canção Nova,Correspondência,72,50,72,50,71,vivoplay.xml
-ec:novotempo,Novo Tempo,Correspondência,84,46,84,46,84,vivoplay.xml
-ec:paieterno,Pai Eterno,Correspondência,84,7,84,80,84,claro.xml
-ec:redegospel,Rede Gospel,Correspondência,60,0,60,0,58,claro.xml
-ec:redevida,Rede Vida,Correspondência,78,57,78,57,78,vivoplay.xml
-ec:tvaparecida,TV Aparecida,Correspondência,63,12,62,12,57,vivoplay.xml
-ec:tvevangelizar,TV Evangelizar,Correspondência,13,7,11,7,11,vivoplay.xml
+ec:tooncast,Tooncast,Correspondência,272,272,272,272,272,EPG-Scrapper-BR
+ec:tvratimbum,TV Ra Tim Bum,Correspondência,210,191,210,191,210,claro.xml
+ec:cancaonova,Canção Nova,Correspondência,76,52,76,52,75,claro.xml
+ec:novotempo,Novo Tempo,Correspondência,84,49,84,49,84,claro.xml
+ec:paieterno,Pai Eterno,Correspondência,85,9,85,85,85,claro.xml
+ec:redegospel,Rede Gospel,Correspondência,57,0,57,0,55,claro.xml
+ec:redevida,Rede Vida,Correspondência,86,63,86,63,86,claro.xml
+ec:tvaparecida,TV Aparecida,Correspondência,67,17,67,17,61,claro.xml
+ec:tvevangelizar,TV Evangelizar,Correspondência,8,6,8,6,6,EPG-Scrapper-BR
