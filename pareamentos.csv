@@ -1,56 +1,56 @@
 TvvioId,Tvvio,XmltvId,XmltvName,Status
-ec:aee,A&E,claro.xml,claro.xml,Correspondência
-ec:amc,AMC,claro.xml,claro.xml,Correspondência
+ec:aee,A&E,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:amc,AMC,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
 ec:amcseries,AMC Séries,EPG-Scrapper-BR,EPG-Scrapper-BR,Correspondência
-ec:axn,AXN,claro.xml,claro.xml,Correspondência
-ec:cinemax,Cinemax,claro.xml,claro.xml,Correspondência
-ec:globoplaynovelas,Globoplay Novelas,claro.xml,claro.xml,Correspondência
-ec:hbo,HBO,claro.xml,claro.xml,Correspondência
-ec:hbo2,HBO 2,claro.xml,claro.xml,Correspondência
-ec:hbofamily,HBO Family,claro.xml,claro.xml,Correspondência
-ec:hbomundi,HBO Mundi,claro.xml,claro.xml,Correspondência
+ec:axn,AXN,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:cinemax,Cinemax,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:globoplaynovelas,Globoplay Novelas,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:hbo,HBO,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:hbo2,HBO 2,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:hbofamily,HBO Family,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:hbomundi,HBO Mundi,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
 ec:hboplus,HBO Plus,EPG-Scrapper-BR,EPG-Scrapper-BR,Correspondência
-ec:hbopop,HBO POP,claro.xml,claro.xml,Correspondência
-ec:hbosignature,HBO Signature,claro.xml,claro.xml,Correspondência
-ec:hboxtreme,HBO Xtreme,claro.xml,claro.xml,Correspondência
-ec:megapix,Megapix,claro.xml,claro.xml,Correspondência
+ec:hbopop,HBO POP,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:hbosignature,HBO Signature,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:hboxtreme,HBO Xtreme,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:megapix,Megapix,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
 ec:paramountnetwork,Paramount Network,,,Sem correspondência
-ec:sonychannel,Sony Channel,claro.xml,claro.xml,Correspondência
-ec:space,Space,claro.xml,claro.xml,Correspondência
-ec:studiouniversal,Studio Universal,claro.xml,claro.xml,Correspondência
-ec:tcaction,Telecine Action,claro.xml,claro.xml,Correspondência
-ec:tccult,Telecine Cult,claro.xml,claro.xml,Correspondência
-ec:tcfun,Telecine Fun,claro.xml,claro.xml,Correspondência
-ec:tcpipoca,Telecine Pipoca,claro.xml,claro.xml,Correspondência
-ec:tcpremium,Telecine Premium,claro.xml,claro.xml,Correspondência
-ec:tctouch,Telecine Touch,claro.xml,claro.xml,Correspondência
-ec:tntnovelas,TNT Novelas,claro.xml,claro.xml,Correspondência
-ec:tntseries,TNT Series,claro.xml,claro.xml,Correspondência
+ec:sonychannel,Sony Channel,EPG-Scrapper-BR,EPG-Scrapper-BR,Correspondência
+ec:space,Space,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:studiouniversal,Studio Universal,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:tcaction,Telecine Action,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:tccult,Telecine Cult,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:tcfun,Telecine Fun,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:tcpipoca,Telecine Pipoca,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:tcpremium,Telecine Premium,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:tctouch,Telecine Touch,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:tntnovelas,TNT Novelas,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:tntseries,TNT Series,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
 ec:universaltv,Universal,,,Sem correspondência
-ec:usa,USA,claro.xml,claro.xml,Correspondência
-ec:warner,Warner Channel,claro.xml,claro.xml,Correspondência
-ec:adultswim,Adult Swim,claro.xml,claro.xml,Correspondência
-ec:animalplanet,Animal Planet,claro.xml,claro.xml,Correspondência
-ec:comedycentral,Comedy Central,vinnyoliveira/epg-br fallback,vinnyoliveira/epg-br fallback,Correspondência
-ec:discoverychannel,Discovery Channel,claro.xml,claro.xml,Correspondência
+ec:usa,USA,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:warner,Warner Channel,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:adultswim,Adult Swim,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:animalplanet,Animal Planet,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:comedycentral,Comedy Central,,,Sem correspondência
+ec:discoverychannel,Discovery Channel,,,Sem correspondência
 ec:discoveryhh,Discovery H&H,,,Sem correspondência
-ec:discoveryscience,Discovery Science,claro.xml,claro.xml,Correspondência
-ec:discoverytheater,Discovery Theater,claro.xml,claro.xml,Correspondência
-ec:discoveryturbo,Discovery Turbo,claro.xml,claro.xml,Correspondência
-ec:discoveryworld,Discovery World,claro.xml,claro.xml,Correspondência
-ec:foodnetwork,Food Network,claro.xml,claro.xml,Correspondência
-ec:gnt,GNT,claro.xml,claro.xml,Correspondência
-ec:hgtv,HGTV,claro.xml,claro.xml,Correspondência
-ec:history,History,claro.xml,claro.xml,Correspondência
-ec:history2,History 2,claro.xml,claro.xml,Correspondência
-ec:discoveryid,Discovery ID,claro.xml,claro.xml,Correspondência
-ec:mtv,MTV,vinnyoliveira/epg-br fallback,vinnyoliveira/epg-br fallback,Correspondência
-ec:multishow,Multishow,claro.xml,claro.xml,Correspondência
-ec:bandnews,Band News,claro.xml,claro.xml,Correspondência
-ec:cnnbrasil,CNN Brasil,claro.xml,claro.xml,Correspondência
-ec:globonews,Globo News,claro.xml,claro.xml,Correspondência
-ec:jovempannews,Jovem Pan News,claro.xml,claro.xml,Correspondência
-ec:recordnews,Record News,claro.xml,claro.xml,Correspondência
+ec:discoveryscience,Discovery Science,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:discoverytheater,Discovery Theater,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:discoveryturbo,Discovery Turbo,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:discoveryworld,Discovery World,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:foodnetwork,Food Network,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:gnt,GNT,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:hgtv,HGTV,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:history,History,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:history2,History 2,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:discoveryid,Discovery ID,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:mtv,MTV,,,Sem correspondência
+ec:multishow,Multishow,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:bandnews,Band News,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:cnnbrasil,CNN Brasil,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:globonews,Globo News,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:jovempannews,Jovem Pan News,EPG-Scrapper-BR,EPG-Scrapper-BR,Correspondência
+ec:recordnews,Record News,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
 ec:amazonprimevideo,Amazon Prime,,,Sem grade fixa
 ec:amazonprimevideo02,Amazon Prime 02,,,Sem grade fixa
 ec:amazonprimevideo03,Amazon Prime 03,,,Sem grade fixa
@@ -62,16 +62,16 @@ ec:appletv03,Apple TV 03,,,Sem grade fixa
 ec:appletv04,Apple TV 04,,,Sem grade fixa
 ec:appletv05,Apple TV 05,,,Sem grade fixa
 ec:appletv06,Apple TV 06,,,Sem grade fixa
-ec:bandsports,Band Sports,claro.xml,claro.xml,Correspondência
+ec:bandsports,Band Sports,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
 ec:canalgoat,Canal GOAT,,,Sem correspondência
-ec:canaloff,Canal Off,claro.xml,claro.xml,Correspondência
+ec:canaloff,Canal Off,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
 ec:cazetv,CazéTV,,,Sem grade fixa
 ec:cazetv2,CazéTV 2,,,Sem grade fixa
 ec:cazetv3,CazéTV 3,,,Sem grade fixa
 ec:cazetv4,CazéTV 4,,,Sem grade fixa
 ec:cazetv5,CazéTV 5,,,Sem grade fixa
 ec:cazetv6,CazéTV 6,,,Sem grade fixa
-ec:combate,Combate,claro.xml,claro.xml,Correspondência
+ec:combate,Combate,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
 ec:dazn,DAZN,,,Sem grade fixa
 ec:disneyplus07,Disney + 07,,,Sem grade fixa
 ec:disneyplus08,Disney + 08,,,Sem grade fixa
@@ -82,20 +82,20 @@ ec:disneyplus03,Disney+ 03,,,Sem correspondência
 ec:disneyplus04,Disney+ 04,,,Sem correspondência
 ec:disneyplus05,Disney+ 05,,,Sem correspondência
 ec:disneyplus06,Disney+ 06,,,Sem correspondência
-ec:espn,ESPN,claro.xml,claro.xml,Correspondência
-ec:espn2,ESPN 2,claro.xml,claro.xml,Correspondência
-ec:espn3,ESPN 3,claro.xml,claro.xml,Correspondência
-ec:espn4,ESPN 4,claro.xml,claro.xml,Correspondência
-ec:espn5,ESPN 5,claro.xml,claro.xml,Correspondência
-ec:espn6,ESPN 6,claro.xml,claro.xml,Correspondência
-ec:getv,GE TV,claro.xml,claro.xml,Correspondência
+ec:espn,ESPN,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:espn2,ESPN 2,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:espn3,ESPN 3,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:espn4,ESPN 4,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:espn5,ESPN 5,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:espn6,ESPN 6,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:getv,GE TV,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
 ec:max,Max,,,Sem grade fixa
 ec:max02,Max 02,,,Sem grade fixa
 ec:max03,Max 03,,,Sem grade fixa
 ec:max04,Max 04,,,Sem grade fixa
 ec:max05,Max 05,,,Sem grade fixa
 ec:max06,Max 06,,,Sem grade fixa
-ec:nsports,N Sports,vivoplay.xml,vivoplay.xml,Correspondência
+ec:nsports,N Sports,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
 ec:nossofutebol,Nosso Futebol,,,Sem correspondência
 ec:paramountplus,Paramount Plus,,,Sem correspondência
 ec:paramountplus02,Paramount + 02,,,Sem grade fixa
@@ -104,53 +104,53 @@ ec:paramountplus04,Paramount+ 04,,,Sem correspondência
 ec:paramountplus05,Paramount+ 05,,,Sem correspondência
 ec:paramountplus06,Paramount+ 06,,,Sem correspondência
 ec:paramountplus07,Paramount+ 07,,,Sem correspondência
-ec:premiere2,Premiere 2,claro.xml,claro.xml,Correspondência
-ec:premiere3,Premiere 3,claro.xml,claro.xml,Correspondência
-ec:premiere4,Premiere 4,claro.xml,claro.xml,Correspondência
-ec:premiere5,Premiere 5,claro.xml,claro.xml,Correspondência
-ec:premiere6,Premiere 6,claro.xml,claro.xml,Correspondência
-ec:premiere7,Premiere 7,claro.xml,claro.xml,Correspondência
+ec:premiere2,Premiere 2,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:premiere3,Premiere 3,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:premiere4,Premiere 4,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:premiere5,Premiere 5,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:premiere6,Premiere 6,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:premiere7,Premiere 7,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
 ec:premiere8,Premiere 8,,,Sem correspondência
-ec:premiereclubes,Premiere Clubes,claro.xml,claro.xml,Correspondência
-ec:sportv,Sportv,claro.xml,claro.xml,Correspondência
-ec:sportv2,Sportv 2,claro.xml,claro.xml,Correspondência
-ec:sportv3,Sportv 3,claro.xml,claro.xml,Correspondência
-ec:sportynet,SportyNet,claro.xml,claro.xml,Correspondência
-ec:sportynet1,SportyNet +1,claro.xml,claro.xml,Correspondência
-ec:sportynet2,SportyNet +2,claro.xml,claro.xml,Correspondência
-ec:sportynet3,SportyNet +3,claro.xml,claro.xml,Correspondência
-ec:tnt,TNT,claro.xml,claro.xml,Correspondência
-ec:xsports,XSports,xsports.xml,xsports.xml,Correspondência
+ec:premiereclubes,Premiere Clubes,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:sportv,Sportv,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:sportv2,Sportv 2,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:sportv3,Sportv 3,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:sportynet,SportyNet,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:sportynet1,SportyNet +1,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:sportynet2,SportyNet +2,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:sportynet3,SportyNet +3,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:tnt,TNT,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:xsports,XSports,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
 ec:bandsp,Band SP,,,Sem correspondência
 ec:globodf,Globo DF,,,Sem correspondência
 ec:globoes,Globo ES,,,Sem correspondência
 ec:globomg,Globo MG,,,Sem correspondência
 ec:globors,Globo RS,,,Sem correspondência
 ec:globorj,Globo RJ,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
-ec:globosp,Globo SP,claro.xml,claro.xml,Correspondência
+ec:globosp,Globo SP,EPG-Scrapper-BR,EPG-Scrapper-BR,Correspondência
 ec:recorddf,Record DF,,,Sem correspondência
 ec:recordes,Record Espírito Santo,,,Sem correspondência
 ec:recordmg,Record MG,,,Sem correspondência
 ec:recordrj,Record RJ,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
-ec:recordsp,Record SP,claro.xml,claro.xml,Correspondência
+ec:recordsp,Record SP,,,Sem correspondência
 ec:redetv,RedeTV!,EPG-Scrapper-BR,EPG-Scrapper-BR,Correspondência
 ec:sbtrj,SBT RJ,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
-ec:sbtsp,SBT SP,claro.xml,claro.xml,Correspondência
-ec:tvcultura,TV Cultura,claro.xml,claro.xml,Correspondência
-ec:cartoonnetwork,Cartoon Network,claro.xml,claro.xml,Correspondência
-ec:cartoonito,Cartoonito,claro.xml,claro.xml,Correspondência
-ec:discoverykids,Discovery Kids,claro.xml,claro.xml,Correspondência
+ec:sbtsp,SBT SP,EPG-Scrapper-BR,EPG-Scrapper-BR,Correspondência
+ec:tvcultura,TV Cultura,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:cartoonnetwork,Cartoon Network,,,Sem correspondência
+ec:cartoonito,Cartoonito,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:discoverykids,Discovery Kids,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
 ec:dreamworks,DreamWorks,EPG-Scrapper-BR,EPG-Scrapper-BR,Correspondência
-ec:gloob,Gloob,claro.xml,claro.xml,Correspondência
-ec:gloobinho,Gloobinho,claro.xml,claro.xml,Correspondência
+ec:gloob,Gloob,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:gloobinho,Gloobinho,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
 ec:nickjr,Nick Jr.,EPG-Scrapper-BR,EPG-Scrapper-BR,Correspondência
 ec:nickelodeon,Nickelodeon,,,Sem correspondência
 ec:tooncast,Tooncast,EPG-Scrapper-BR,EPG-Scrapper-BR,Correspondência
-ec:tvratimbum,TV Ra Tim Bum,claro.xml,claro.xml,Correspondência
-ec:cancaonova,Canção Nova,claro.xml,claro.xml,Correspondência
-ec:novotempo,Novo Tempo,claro.xml,claro.xml,Correspondência
-ec:paieterno,Pai Eterno,claro.xml,claro.xml,Correspondência
-ec:redegospel,Rede Gospel,claro.xml,claro.xml,Correspondência
-ec:redevida,Rede Vida,claro.xml,claro.xml,Correspondência
-ec:tvaparecida,TV Aparecida,claro.xml,claro.xml,Correspondência
+ec:tvratimbum,TV Ra Tim Bum,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:cancaonova,Canção Nova,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:novotempo,Novo Tempo,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:paieterno,Pai Eterno,EPG-Scrapper-BR,EPG-Scrapper-BR,Correspondência
+ec:redegospel,Rede Gospel,EPG-Scrapper-BR,EPG-Scrapper-BR,Correspondência
+ec:redevida,Rede Vida,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
+ec:tvaparecida,TV Aparecida,rootcoder/epgtv Rio map,rootcoder/epgtv Rio map,Correspondência
 ec:tvevangelizar,TV Evangelizar,EPG-Scrapper-BR,EPG-Scrapper-BR,Correspondência
