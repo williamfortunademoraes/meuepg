@@ -48,7 +48,7 @@ ec:mtv,MTV,vinnyoliveira/epg-br fallback,vinnyoliveira/epg-br fallback,Correspon
 ec:multishow,Multishow,globo.xml,globo.xml,Correspondência
 ec:bandnews,Band News,vivoplay.xml,vivoplay.xml,Correspondência
 ec:cnnbrasil,CNN Brasil,claro.xml,claro.xml,Correspondência
-ec:globonews,Globo News,vivoplay.xml,vivoplay.xml,Correspondência
+ec:globonews,Globo News,globo.xml,globo.xml,Correspondência
 ec:jovempannews,Jovem Pan News,vivoplay.xml,vivoplay.xml,Correspondência
 ec:recordnews,Record News,vivoplay.xml,vivoplay.xml,Correspondência
 ec:amazonprimevideo,Amazon Prime,,,Sem grade fixa
